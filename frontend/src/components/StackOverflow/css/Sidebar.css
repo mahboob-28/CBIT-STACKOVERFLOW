@@ -1,0 +1,12 @@
+.qa-sidebar { position:sticky;top:60px;padding:26px 14px 20px 8px;align-self:start;display:flex;flex-direction:column;gap:3px; }
+.qa-sidebar a { display:flex;align-items:center;gap:10px;text-decoration:none;color:#3c4146;line-height:1.25;font-size:14px;padding:10px 12px;border-radius:6px; }
+.qa-sidebar .MuiSvgIcon-root { font-size:19px; }
+.qa-sidebar a:nth-child(5) { margin-top:22px; }
+.qa-sidebar a:hover { background:#f6f7f8; }
+.qa-sidebar a[aria-current] { color:#0c0d0e;background:#eff0f1;font-weight:650; }
+@media(max-width:860px){
+  .qa-sidebar { position:static;flex-direction:row;overflow-x:auto;gap:4px;padding:10px 12px;border-bottom:1px solid #d6d9dc;scrollbar-width:thin; }
+  .qa-sidebar a { flex:none;gap:6px;padding:9px; }
+  .qa-sidebar a:nth-child(5) { margin:0; }
+  .qa-sidebar .MuiSvgIcon-root { font-size:16px; }
+}

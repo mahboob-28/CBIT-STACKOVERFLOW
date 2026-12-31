@@ -1,0 +1,75 @@
+.qa-thread {
+  max-width: 940px;
+}
+
+.qa-thread .qa-author {
+  margin-top: 12px;
+}
+
+.qa-rich-text {
+  color: #232629;
+  line-height: 1.65;
+  margin: 16px 0;
+}
+
+.qa-rich-text ol,
+.qa-rich-text ul {
+  padding-left: 26px;
+}
+
+.qa-rich-text pre {
+  padding: 12px 16px;
+  border-radius: 6px;
+  margin: 12px 0;
+  background: #22272e;
+  color: white;
+  font-size: 14px;
+  overflow-x: auto; white-space: pre-wrap; overflow-wrap: anywhere;
+}
+
+.qa-rich-text blockquote {
+  padding: 8px 14px;
+  border-left: 3px solid #c9ced3;
+  margin: 10px 0;
+  background: #f5f6f7;
+}
+
+.qa-comments {
+  padding: 0 0 16px;
+  margin-top: 18px;
+  border-bottom: 1px solid var(--qa-line);
+}
+
+.qa-comment {
+  border-top: 1px solid var(--qa-line);
+  color: var(--qa-muted);
+  padding: 10px 0;
+  font-size: 13px;
+}
+
+.qa-comment p {
+  color: var(--qa-ink);
+  white-space: pre-wrap;
+  font-size: 15px;
+  margin-bottom: 4px;
+}
+
+.qa-comments textarea {
+  display: block;
+  resize: vertical;
+  margin: 10px 0;
+}
+
+.qa-answers,
+.qa-reply {
+  margin-top: 22px;
+}
+
+.qa-answer {
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--qa-line);
+}
+
+.qa-reply .quill {
+  margin: 12px 0 16px;
+}

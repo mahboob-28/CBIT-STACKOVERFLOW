@@ -1,0 +1,42 @@
+.auth-page {
+  min-height: calc(100vh - 60px);
+  padding: clamp(28px, 8vh, 100px) 18px 28px;
+  box-sizing: border-box;
+  background: #f5f6f7;
+  color: #232629;
+}
+.auth-panel {
+  box-sizing: border-box;
+  max-width: 406px;
+  margin: 0 auto;
+  padding: 32px;
+  border-radius: 12px;
+  border: 1px solid #d9e3e7;
+  background: #fff;
+  box-shadow: 0 8px 26px #2326290a;
+}
+.auth-panel h1 { font-size: 28px; letter-spacing: -.6px; }
+.auth-panel > p { margin: 8px 0 24px; font-size: 15px; color: #535a60; line-height: 1.55; }
+.auth-panel label { display: block; font-weight: 600; font-size: 14px; margin: 16px 0; }
+.auth-panel input, .auth-panel button {
+  box-sizing: border-box;
+  display: block;
+  width: 100%;
+  padding: 11px 12px;
+  border: 1px solid #b4c7d0;
+  border-radius: 6px;
+  font: inherit;
+  font-size: 15px;
+}
+.auth-panel input { margin-top: 6px; font-weight: 400; color: inherit; }
+.auth-panel input:focus { outline: 2px solid #166cc1; outline-offset: 1px; }
+.auth-panel button { cursor: pointer; font-weight: 600; margin-top: 12px; }
+.auth-panel .auth-primary { background: #166cc1; border-color: #166cc1; color: white; margin-top: 24px; }
+.auth-panel .auth-primary:hover { background: #105ca8; }
+.auth-panel .auth-alt { color: #232629; background: #fff; }
+.auth-panel .auth-alt:hover { background: #e8f3ff; }
+.auth-panel .auth-switch { color: #166cc1; border: none; background: transparent; padding-bottom: 0; }
+.auth-panel .auth-switch:hover { text-decoration: underline; }
+.auth-panel button:disabled { cursor: wait; opacity: .65; }
+.auth-panel .auth-error { color: #9c3516; font-size: 14px; }
+.auth-page small { display: block; text-align: center; margin-top: 20px; color: #535a60; }

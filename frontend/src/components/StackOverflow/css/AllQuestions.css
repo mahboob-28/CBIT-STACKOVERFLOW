@@ -1,0 +1,40 @@
+.qa-summary {
+  display:flex;
+  gap:16px;
+  margin-left:calc(-1 * var(--gutter));
+  padding:16px 16px 16px var(--gutter);
+  border-bottom:1px solid var(--qa-line);
+}
+.qa-stats {
+  display:flex;
+  flex-direction:column;
+  gap:5px;
+  align-items:flex-end;
+  flex:0 0 102px;
+  color:var(--qa-muted);
+  font-size:13px;
+}
+.qa-stats span { padding:2px 6px; }
+.qa-answered { color:#157347;border:1px solid #329160;border-radius:4px; }
+.qa-preview { flex:1;min-width:0; }
+.qa-board .qa-preview h2 { font-size:18px;font-weight:450;line-height:1.35; }
+.qa-preview h2 a { color:#0b65bf; }
+.qa-preview h2 a:hover { color:#084f96;text-decoration:underline; }
+.qa-preview > p {
+  margin:5px 0 10px;
+  font-size:14px;
+  color:#363d44;
+  display:-webkit-box;
+  -webkit-line-clamp:2;
+  -webkit-box-orient:vertical;
+  overflow:hidden;
+}
+.qa-byline { flex-wrap:wrap;gap:10px; }
+.qa-byline .qa-author { margin-left:auto; }
+.qa-byline .MuiAvatar-root { font-size:10px;width:20px;height:20px; }
+@media(max-width:730px){
+  .qa-summary { flex-direction:column;gap:7px;padding-right:0; }
+  .qa-stats { flex:auto;flex-direction:row;align-items:center; }
+  .qa-stats span:first-child:not(.qa-answered) { padding-left:0; }
+  .qa-board .qa-preview h2 { font-size:17px; }
+}

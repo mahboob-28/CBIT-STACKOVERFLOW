@@ -1,0 +1,56 @@
+.qa-ask {
+  max-width: 870px;
+}
+
+.qa-ask h1 {
+  margin-top: 12px;
+}
+
+.qa-ask-fields {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 18px;
+  margin: 20px 0;
+  padding: 22px;
+  border: 1px solid var(--qa-line);
+  border-radius: 8px;
+  background: white;
+  box-shadow: 0 4px 14px rgba(21, 45, 70, 0.05);
+}
+
+.qa-ask-fields label,
+.qa-ask-fields h2 {
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.qa-ask-fields > div > p {
+  margin: 2px 0 8px;
+  font-size: 14px;
+  color: var(--qa-muted);
+}
+
+.qa-ask-fields .rti--container {
+  --rti-main: var(--qa-blue);
+  --rti-border: #b9c8d5;
+  --rti-tag: #eff0f1;
+  --rti-radius: 5px;
+  --rti-s: 8px;
+  font-size: 15px;
+}
+
+.qa-ask-fields .rti--tag {
+  color: #3b4045;
+  max-width: 100%;
+}
+
+.qa-ask-fields .rti--input {
+  flex: 1;
+  min-width: 130px;
+}
+
+@media (max-width: 600px) {
+  .qa-ask-fields {
+    padding: 14px;
+  }
+}

@@ -1,0 +1,56 @@
+.site-header {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 20;
+  background: #fff;
+  border-top: 3px solid #f48024;
+  border-bottom: 1px solid #d6d9dc;
+}
+.site-header-inner {
+  max-width: 1280px;
+  padding: 0 16px;
+  margin: auto;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  font-size: 14px;
+}
+.site-header a { color: #515960; text-decoration: none; }
+.site-header a:hover { color: #0c0d0e; }
+.site-header .brand { display: flex;align-items:center;gap:5px;color:#0c0d0e;letter-spacing:-1px;font-size:22px;white-space:nowrap; }
+.brand img { width: 30px;height: 32px; }
+.brand b { font-weight: 700; }
+.qa-search {
+  display: flex;align-items:center;flex:1;min-width:0;
+  border: 1px solid #b8c1ca;border-radius:6px;background:white;
+}
+.qa-search:focus-within { border-color: #55a1e8;box-shadow:0 0 0 3px #deecfa; }
+.qa-search button { background:none; border:0; color:#636b74;cursor:pointer;display:flex;align-items:center;padding:5px 7px; }
+.qa-search button:hover { color:#145ea8; }
+.qa-search input { width:100%;min-width:0;border:none;font:inherit;color:#16191b;outline:0;padding-right:8px; }
+.help-link { display:flex; }
+.account, .account a { display: flex; align-items: center; gap: 16px; }
+.account a { gap: 8px; }
+.account b { font-size:15px;display:grid;place-items:center;color:#fff;background:#385c88;width:29px;height:29px;border-radius:5px; }
+.account span { max-width: 12vw;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-weight:600;color:#303840; }
+.account button {
+  white-space:nowrap;font:inherit;color:#1465b7;border:1px solid #1976d2;background:white;
+  border-radius:6px;padding:8px 13px;cursor:pointer;
+}
+.account button:hover { background: #eaf4ff; }
+@media(max-width:1030px) {
+  .top-link, .account span { display:none; }
+  .site-header-inner { gap:14px; }
+}
+@media(max-width:730px) {
+  .site-header-inner { flex-wrap:wrap;height:auto;min-height:54px;gap:9px;padding:10px 13px; }
+  .qa-search { order:4;flex-basis:100%; }
+  .account { margin-left:auto;gap:10px; }
+  .help-link { display:none; }
+  .site-header .brand { font-size:19px; }
+  .brand img { width:24px;height:26px; }
+  .account button { padding:7px 10px; }
+  .qa-search input { font-size:16px; }
+}
+@media(max-width:370px) { .account b { display:none; } .account { gap:0; } }

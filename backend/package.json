@@ -1,0 +1,13 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "The project root manages the Express app and its dependencies.",
+  "main": "server.js",
+  "scripts": {
+    "start": "npm --prefix .. start",
+    "test": "npm --prefix .. test",
+    "stop": "npm --prefix .. stop"
+  },
+  "license": "ISC"
+}
